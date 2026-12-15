@@ -1,10 +1,10 @@
 <!-- Greeting -->
-# E/T/H/I/S (Elevate Humanity Thru Self Inspiration)
+# E/T/H/I/S
 
 <!--Introduction -->
 Jama, technically non-technical. 
 
-Village raised, the west just spoiled me. Some kind of paradise this turned out to be, was just another npc stuck in the machine. I'm over woke now though, i'm wide awake and a real C O G in the Machine, who's annoyingly hopeful. These Limbs n Thangs tried to hold me back but im a traveller, a NOMAD, the 3rd OutKast from the 1st Coast, we down black hawks and tells them to stick their aid where it don't shine. I'm owed none and owe everything to them. I'm not ungreatful these are just some OMEGA POINTS; Pay attention - it's the only currency I accept!
+Village raised, west just spoiled me. Some kind of paradise it turned out to be. Wide awake and aiming to be a C O G in the Machine, also annoyingly hopeful. These Limbs n Thangs tried to hold me back but im a traveller, from the 1st Coast, we down black hawks and tells them to stick their aid. I'm owed none and owe everything to them. I'm not ungreatful these are just OMEGA POINTS; Pay attention - it's the only currency I accept!
 
 ###  Ethos:
 It all matters and it doesnt in the end. Only here to witness, not to play judge or fixer.
